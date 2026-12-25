@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EarthMC coordinate converter</title>
-<meta name="description" content="Convert real-world latitude and longitude into EarthMC (Aurora) Minecraft X/Z coordinates and back, with a real-world map and the live EarthMC map side by side.">
+<meta name="description" content="Convert real-world latitude and longitude into EarthMC (Nostra) Minecraft X/Z coordinates and back, with a real-world map and the live EarthMC map side by side.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -50,7 +50,7 @@ footer a{color:inherit}
 <body>
 <header><div>
   <h1>EarthMC coordinate converter</h1>
-  <p>Turn a real place into Aurora X/Z coordinates, or find where in the real world a Minecraft spot would be. Click either map to drop a pin on both.</p>
+  <p>Turn a real place into Nostra X/Z coordinates, or find where in the real world a Minecraft spot would be. Click either map to drop a pin on both.</p>
 </div></header>
 
 <main>
@@ -75,7 +75,7 @@ footer a{color:inherit}
     <div class="swap" aria-hidden="true">⇄</div>
 
     <div class="card">
-      <h2><span class="dot" style="background:var(--grass)"></span>EarthMC (Aurora)</h2>
+      <h2><span class="dot" style="background:var(--grass)"></span>EarthMC (Nostra)</h2>
       <div class="row">
         <div><label for="x">X</label><input id="x" inputmode="numeric"></div>
         <div><label for="z">Z</label><input id="z" inputmode="numeric"></div>
@@ -99,7 +99,7 @@ footer a{color:inherit}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
-  // ---- projection (fitted to town positions on the EarthMC Aurora map) ----
+  // ---- projection (fitted to town positions on the EarthMC Nostra map) ----
   const R = 20552.6, X0 = -48.4, Z0 = 8013.8, D = Math.PI / 180;
   const toMC = (lat, lon) => ({
     x: Math.round(R * lon * D + X0),
